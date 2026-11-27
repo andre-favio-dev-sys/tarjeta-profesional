@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Enlaces profesionales de Andre Favio Ancco Condori." />
+    <meta name="theme-color" content="#09111f" />
+    <title>Andre Favio | Enlaces profesionales</title>
+    <link rel="preconnect" href="https://github.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <main class="page-shell">
+      <section class="profile-card" aria-labelledby="profile-name">
+        <div class="topbar">
+          <span class="monogram" aria-hidden="true">AF</span>
+          <button class="share-button" id="shareButton" type="button" aria-label="Compartir esta página">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a3 3 0 1 0-2.83-4H15a3 3 0 0 0 .53 1.7L8.91 9.01A3 3 0 0 0 7 8.35a3 3 0 1 0 1.91 5.64l6.62 3.31A3 3 0 0 0 15 19a3 3 0 1 0 .91-2.15l-6.62-3.31c.14-.49.14-1 0-1.49l6.62-3.31c.55.49 1.27.79 2.09.79V8Z"/></svg>
+          </button>
+        </div>
+
+        <header class="profile-header">
+          <div class="avatar-wrap">
+            <img src="https://github.com/andre-favio-dev-sys.png" alt="Foto de perfil de Andre Favio" class="avatar" />
+            <span class="status-dot" title="Disponible para conectar"></span>
+          </div>
+          <p class="eyebrow">DESARROLLADOR FULL STACK</p>
+          <h1 id="profile-name">Andre Favio<br />Ancco Condori</h1>
+          <p class="bio">Estudiante de Diseño y Desarrollo de Software en Arequipa, Perú.</p>
+        </header>
+
+        <nav class="link-list" aria-label="Enlaces profesionales">
+          <a class="profile-link github" href="https://github.com/andre-favio-dev-sys" target="_blank" rel="noreferrer">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 .7A11.5 11.5 0 0 0 8.36 23.1c.58.1.79-.25.79-.56v-2.23c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.72 5.39-5.31 5.68.42.36.79 1.07.79 2.17v3.24c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
+            </span>
+            <span class="link-copy"><strong>GitHub</strong><small>Explora mis proyectos y código</small></span>
+            <span class="external-mark" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="profile-link linkedin" id="linkedinLink" href="https://www.linkedin.com/in/andre-ancco-condori" target="_blank" rel="noreferrer">
+            <span class="link-icon text-icon" aria-hidden="true">in</span>
+            <span class="link-copy"><strong>LinkedIn</strong><small>Conecta conmigo profesionalmente</small></span>
+            <span class="external-mark" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="profile-link cv" id="cvLink" href="cv-andre-favio.pdf" target="_blank">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 2h8l4 4v16H6V2Zm7 1.5V7h3.5L13 3.5ZM8.5 11v1.5h7V11h-7Zm0 3.5V16h7v-1.5h-7Zm0 3.5v1.5H13V18H8.5Z"/></svg>
+            </span>
+            <span class="link-copy"><strong>Currículum vitae</strong><small>Consulta o descarga mi CV</small></span>
+            <span class="external-mark download-mark" aria-hidden="true">↓</span>
+          </a>
+        </nav>
+
+        <footer>
+          <span class="footer-line"></span>
+          <p>Diseñando ideas. Construyendo soluciones.</p>
+          <span class="location">Arequipa, Perú</span>
+        </footer>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Enlace copiado</div>
+    <script src="script.js"></script>
+  </body>
+</html>
